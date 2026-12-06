@@ -23,3 +23,6 @@ env.bak/
 venv.bak/ 
 
 test*.sh
+
+# Local Report Files
+.coverage
